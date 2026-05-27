@@ -1,0 +1,5 @@
+outs:
+- md5: 18eb0152ad7f65a75e79ce15eb81e51f
+  size: 6497
+  hash: md5
+  path: resumes.csv
