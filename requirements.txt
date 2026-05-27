@@ -1,0 +1,54 @@
+# =====================
+# CORE DATA STACK
+# =====================
+numpy
+pandas
+scikit-learn
+scipy
+
+# =====================
+# NLP (FREE + LIGHTWEIGHT)
+# =====================
+nltk
+spacy
+regex
+
+# =====================
+# ML MODELS
+# =====================
+xgboost
+
+# =====================
+# MLOPS (FREE)
+# =====================
+mlflow
+dvc
+
+# =====================
+# API (FREE)
+# =====================
+fastapi
+uvicorn
+
+# =====================
+# UTILITIES
+# =====================
+joblib
+python-dotenv
+
+# =====================
+# FILE HANDLING
+# =====================
+pyarrow
+
+# =====================
+# PDF parsing (optional but free)
+# =====================
+pdfminer.six
+PyPDF2
+
+# =====================
+# VISUALIZATION (optional for notebooks)
+# =====================
+matplotlib
+seaborn

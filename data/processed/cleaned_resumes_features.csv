@@ -1,0 +1,101 @@
+resume_id,resume_text,category,cleaned_resume,skills,skill_count
+1,Java developer with Spring Boot AWS Docker,backend,java developer with spring boot aws docker,"['java', 'spring', 'spring boot', 'aws', 'docker']",5
+2,Python ML engineer with sklearn pandas tensorflow,data_science,python ml engineer with sklearn pandas tensorflow,['python'],1
+3,Frontend React developer with JavaScript HTML CSS,frontend,frontend react developer with javascript html css,"['react', 'javascript']",2
+4,DevOps engineer with AWS Docker Kubernetes CI CD,devops,devops engineer with aws docker kubernetes ci cd,"['aws', 'docker', 'kubernetes']",3
+5,Full stack developer Java Spring React AWS,fullstack,full stack developer java spring react aws,"['java', 'spring', 'aws', 'react']",4
+6,Machine learning engineer NLP deep learning Python,ai,machine learning engineer nlp deep learning python,"['python', 'machine learning', 'nlp']",3
+7,Backend engineer Java microservices Kafka SQL,backend,backend engineer java microservices kafka sql,"['java', 'sql']",2
+8,Cloud engineer AWS Azure Terraform Linux,cloud,cloud engineer aws azure terraform linux,"['aws', 'linux']",2
+9,Python backend developer with Flask FastAPI REST APIs,backend,python backend developer with flask fastapi rest apis,"['python', 'flask', 'fastapi']",3
+10,Data scientist with Python pandas numpy machine learning,data_science,data scientist with python pandas numpy machine learning,"['python', 'machine learning']",2
+11,Frontend developer with React Redux JavaScript,frontend,frontend developer with react redux javascript,"['react', 'javascript']",2
+12,DevOps engineer with Docker Kubernetes Jenkins pipelines,devops,devops engineer with docker kubernetes jenkins pipelines,"['docker', 'kubernetes']",2
+13,Java backend engineer with Spring Boot microservices,backend,java backend engineer with spring boot microservices,"['java', 'spring', 'spring boot']",3
+14,AI engineer with Python NLP transformers deep learning,ai,ai engineer with python nlp transformers deep learning,"['python', 'nlp']",2
+15,Cloud architect with AWS GCP Terraform distributed systems,cloud,cloud architect with aws gcp terraform distributed systems,['aws'],1
+16,Full stack developer with MERN stack React Node MongoDB,fullstack,full stack developer with mern stack react node mongodb,"['mongodb', 'react']",2
+17,Python developer with Django Flask backend APIs,backend,python developer with django flask backend apis,"['python', 'flask']",2
+18,ML engineer with sklearn pandas feature engineering,data_science,ml engineer with sklearn pandas feature engineering,[],0
+19,Frontend developer with Angular TypeScript JavaScript,frontend,frontend developer with angular typescript javascript,['javascript'],1
+20,DevOps engineer with CI CD pipelines AWS Docker,devops,devops engineer with ci cd pipelines aws docker,"['aws', 'docker']",2
+21,Backend Java developer with Spring Boot Kafka SQL,backend,backend java developer with spring boot kafka sql,"['java', 'sql', 'spring', 'spring boot']",4
+22,Data scientist with machine learning Python statistics,data_science,data scientist with machine learning python statistics,"['python', 'machine learning']",2
+23,Cloud engineer with AWS Lambda EC2 S3 Terraform,cloud,cloud engineer with aws lambda ec s terraform,['aws'],1
+24,Full stack engineer with Java React Spring Boot AWS,fullstack,full stack engineer with java react spring boot aws,"['java', 'spring', 'spring boot', 'aws', 'react']",5
+25,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,"['python', 'fastapi']",2
+26,ML engineer with NLP TensorFlow PyTorch models,data_science,ml engineer with nlp tensorflow pytorch models,['nlp'],1
+27,Frontend developer with Vue JavaScript HTML CSS,frontend,frontend developer with vue javascript html css,['javascript'],1
+28,DevOps engineer with Kubernetes Docker Jenkins AWS,devops,devops engineer with kubernetes docker jenkins aws,"['aws', 'docker', 'kubernetes']",3
+29,Java developer with Spring Boot Hibernate REST APIs,backend,java developer with spring boot hibernate rest apis,"['java', 'spring', 'spring boot']",3
+30,Data scientist with Python machine learning pipelines,data_science,data scientist with python machine learning pipelines,"['python', 'machine learning']",2
+31,Cloud engineer with AWS DevOps architecture scaling,cloud,cloud engineer with aws devops architecture scaling,['aws'],1
+32,Full stack developer with React Node Express MongoDB,fullstack,full stack developer with react node express mongodb,"['mongodb', 'react']",2
+33,Python backend developer with Flask APIs microservices,backend,python backend developer with flask apis microservices,"['python', 'flask']",2
+34,ML engineer with sklearn regression classification models,data_science,ml engineer with sklearn regression classification models,[],0
+35,Frontend developer with React UI UX JavaScript,frontend,frontend developer with react ui ux javascript,"['react', 'javascript']",2
+36,DevOps engineer with Docker Kubernetes CI CD automation,devops,devops engineer with docker kubernetes ci cd automation,"['docker', 'kubernetes']",2
+37,Backend engineer Java Spring Boot REST APIs SQL,backend,backend engineer java spring boot rest apis sql,"['java', 'sql', 'spring', 'spring boot']",4
+38,Data scientist with NLP deep learning Python pandas,data_science,data scientist with nlp deep learning python pandas,"['python', 'nlp']",2
+39,Cloud engineer with AWS Kubernetes Terraform DevOps,cloud,cloud engineer with aws kubernetes terraform devops,"['aws', 'kubernetes']",2
+40,Full stack developer with React Java Spring AWS,fullstack,full stack developer with react java spring aws,"['java', 'spring', 'aws', 'react']",4
+41,Python developer with Flask backend API development,backend,python developer with flask backend api development,"['python', 'flask']",2
+42,ML engineer with TensorFlow neural networks deep learning,data_science,ml engineer with tensorflow neural networks deep learning,[],0
+43,Frontend developer with HTML CSS JavaScript React,frontend,frontend developer with html css javascript react,"['react', 'javascript']",2
+44,DevOps engineer with AWS Docker CI CD pipelines,devops,devops engineer with aws docker ci cd pipelines,"['aws', 'docker']",2
+45,Backend developer Java microservices Spring Boot Kafka,backend,backend developer java microservices spring boot kafka,"['java', 'spring', 'spring boot']",3
+46,Data scientist with Python AI machine learning models,data_science,data scientist with python ai machine learning models,"['python', 'machine learning']",2
+47,Cloud engineer with AWS infrastructure automation Linux,cloud,cloud engineer with aws infrastructure automation linux,"['aws', 'linux']",2
+48,Full stack developer with MERN stack deployment AWS,fullstack,full stack developer with mern stack deployment aws,['aws'],1
+49,Python backend engineer with Django REST APIs,backend,python backend engineer with django rest apis,['python'],1
+50,ML engineer with NLP transformers AI models Python,data_science,ml engineer with nlp transformers ai models python,"['python', 'nlp']",2
+51,Frontend developer with Angular frontend development,frontend,frontend developer with angular frontend development,[],0
+52,DevOps engineer with Kubernetes Docker AWS Jenkins,devops,devops engineer with kubernetes docker aws jenkins,"['aws', 'docker', 'kubernetes']",3
+53,Java backend developer with Spring Boot microservices,backend,java backend developer with spring boot microservices,"['java', 'spring', 'spring boot']",3
+54,Data scientist with machine learning Python analytics,data_science,data scientist with machine learning python analytics,"['python', 'machine learning']",2
+55,Cloud engineer with AWS Terraform cloud computing,cloud,cloud engineer with aws terraform cloud computing,['aws'],1
+56,Full stack developer with React Node backend APIs,fullstack,full stack developer with react node backend apis,['react'],1
+57,Python developer with Flask FastAPI backend systems,backend,python developer with flask fastapi backend systems,"['python', 'flask', 'fastapi']",3
+58,ML engineer with sklearn data preprocessing pipelines,data_science,ml engineer with sklearn data preprocessing pipelines,[],0
+59,Frontend developer with Vue JavaScript frontend UI,frontend,frontend developer with vue javascript frontend ui,['javascript'],1
+60,DevOps engineer with CI CD Docker Kubernetes AWS,devops,devops engineer with ci cd docker kubernetes aws,"['aws', 'docker', 'kubernetes']",3
+61,Backend Java engineer with Spring Boot APIs SQL,backend,backend java engineer with spring boot apis sql,"['java', 'sql', 'spring', 'spring boot']",4
+62,Data scientist with deep learning NLP AI Python,data_science,data scientist with deep learning nlp ai python,"['python', 'nlp']",2
+63,Cloud engineer with AWS cloud architecture DevOps,cloud,cloud engineer with aws cloud architecture devops,['aws'],1
+64,Full stack developer with React Node Express MongoDB,fullstack,full stack developer with react node express mongodb,"['mongodb', 'react']",2
+65,Python backend developer with API microservices Flask,backend,python backend developer with api microservices flask,"['python', 'flask']",2
+66,ML engineer with TensorFlow machine learning models,data_science,ml engineer with tensorflow machine learning models,['machine learning'],1
+67,Frontend developer with React JavaScript frontend apps,frontend,frontend developer with react javascript frontend apps,"['react', 'javascript']",2
+68,DevOps engineer with automation CI CD Kubernetes,devops,devops engineer with automation ci cd kubernetes,['kubernetes'],1
+69,Java backend developer with Spring Boot Kafka systems,backend,java backend developer with spring boot kafka systems,"['java', 'spring', 'spring boot']",3
+70,Data scientist with Python ML data analysis,data_science,data scientist with python ml data analysis,['python'],1
+71,Cloud engineer with AWS scalable infrastructure DevOps,cloud,cloud engineer with aws scalable infrastructure devops,['aws'],1
+72,Full stack developer with MERN stack React Node,fullstack,full stack developer with mern stack react node,['react'],1
+73,Python developer with backend APIs Django Flask,backend,python developer with backend apis django flask,"['python', 'flask']",2
+74,ML engineer with NLP deep learning AI pipelines,data_science,ml engineer with nlp deep learning ai pipelines,['nlp'],1
+75,Frontend developer with HTML CSS JS React,frontend,frontend developer with html css js react,['react'],1
+76,DevOps engineer with Docker Kubernetes cloud systems,devops,devops engineer with docker kubernetes cloud systems,"['docker', 'kubernetes']",2
+77,Backend engineer Java Spring Boot microservices APIs,backend,backend engineer java spring boot microservices apis,"['java', 'spring', 'spring boot']",3
+78,Data scientist with ML statistical modeling Python,data_science,data scientist with ml statistical modeling python,['python'],1
+79,Cloud engineer with AWS DevOps cloud automation,cloud,cloud engineer with aws devops cloud automation,['aws'],1
+80,Full stack developer with React Node AWS stack,fullstack,full stack developer with react node aws stack,"['aws', 'react']",2
+81,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,"['python', 'fastapi']",2
+82,ML engineer with sklearn AI ML pipelines Python,data_science,ml engineer with sklearn ai ml pipelines python,['python'],1
+83,Frontend developer with Angular UI development JavaScript,frontend,frontend developer with angular ui development javascript,['javascript'],1
+84,DevOps engineer with Docker Kubernetes CI CD pipelines,devops,devops engineer with docker kubernetes ci cd pipelines,"['docker', 'kubernetes']",2
+85,Java backend developer with Spring Boot REST APIs,backend,java backend developer with spring boot rest apis,"['java', 'spring', 'spring boot']",3
+86,Data scientist with NLP AI machine learning models,data_science,data scientist with nlp ai machine learning models,"['machine learning', 'nlp']",2
+87,Cloud engineer with AWS Terraform DevOps tools,cloud,cloud engineer with aws terraform devops tools,['aws'],1
+88,Full stack developer with MERN stack deployment,fullstack,full stack developer with mern stack deployment,[],0
+89,Python backend developer with Flask APIs systems,backend,python backend developer with flask apis systems,"['python', 'flask']",2
+90,ML engineer with TensorFlow deep learning models,data_science,ml engineer with tensorflow deep learning models,[],0
+91,Frontend developer with React frontend UI systems,frontend,frontend developer with react frontend ui systems,['react'],1
+92,DevOps engineer with CI CD automation AWS Docker,devops,devops engineer with ci cd automation aws docker,"['aws', 'docker']",2
+93,Backend engineer Java Spring Boot microservices,backend,backend engineer java spring boot microservices,"['java', 'spring', 'spring boot']",3
+94,Data scientist with Python ML pipelines analytics,data_science,data scientist with python ml pipelines analytics,['python'],1
+95,Cloud engineer with AWS cloud DevOps systems,cloud,cloud engineer with aws cloud devops systems,['aws'],1
+96,Full stack developer with React Node Express,fullstack,full stack developer with react node express,['react'],1
+97,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,"['python', 'fastapi']",2
+98,ML engineer with NLP machine learning pipelines,data_science,ml engineer with nlp machine learning pipelines,"['machine learning', 'nlp']",2
+99,Frontend developer with Angular UI development,frontend,frontend developer with angular ui development,[],0
+100,DevOps engineer with Kubernetes Docker AWS CI CD,devops,devops engineer with kubernetes docker aws ci cd,"['aws', 'docker', 'kubernetes']",3

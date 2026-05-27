@@ -1,0 +1,101 @@
+resume_id,resume_text,category,cleaned_resume,match_score
+1,Java developer with Spring Boot AWS Docker,backend,java developer with spring boot aws docker,64.52
+2,Python ML engineer with sklearn pandas tensorflow,data_science,python ml engineer with sklearn pandas tensorflow,4.05
+3,Frontend React developer with JavaScript HTML CSS,frontend,frontend react developer with javascript html css,0.0
+4,DevOps engineer with AWS Docker Kubernetes CI CD,devops,devops engineer with aws docker kubernetes ci cd,24.8
+5,Full stack developer Java Spring React AWS,fullstack,full stack developer java spring react aws,32.36
+6,Machine learning engineer NLP deep learning Python,ai,machine learning engineer nlp deep learning python,3.7
+7,Backend engineer Java microservices Kafka SQL,backend,backend engineer java microservices kafka sql,37.37
+8,Cloud engineer AWS Azure Terraform Linux,cloud,cloud engineer aws azure terraform linux,10.48
+9,Python backend developer with Flask FastAPI REST APIs,backend,python backend developer with flask fastapi rest apis,7.71
+10,Data scientist with Python pandas numpy machine learning,data_science,data scientist with python pandas numpy machine learning,0.0
+11,Frontend developer with React Redux JavaScript,frontend,frontend developer with react redux javascript,0.0
+12,DevOps engineer with Docker Kubernetes Jenkins pipelines,devops,devops engineer with docker kubernetes jenkins pipelines,16.81
+13,Java backend engineer with Spring Boot microservices,backend,java backend engineer with spring boot microservices,71.24
+14,AI engineer with Python NLP transformers deep learning,ai,ai engineer with python nlp transformers deep learning,3.73
+15,Cloud architect with AWS GCP Terraform distributed systems,cloud,cloud architect with aws gcp terraform distributed systems,5.5
+16,Full stack developer with MERN stack React Node MongoDB,fullstack,full stack developer with mern stack react node mongodb,0.0
+17,Python developer with Django Flask backend APIs,backend,python developer with django flask backend apis,8.47
+18,ML engineer with sklearn pandas feature engineering,data_science,ml engineer with sklearn pandas feature engineering,3.35
+19,Frontend developer with Angular TypeScript JavaScript,frontend,frontend developer with angular typescript javascript,0.0
+20,DevOps engineer with CI CD pipelines AWS Docker,devops,devops engineer with ci cd pipelines aws docker,24.68
+21,Backend Java developer with Spring Boot Kafka SQL,backend,backend java developer with spring boot kafka sql,40.34
+22,Data scientist with machine learning Python statistics,data_science,data scientist with machine learning python statistics,0.0
+23,Cloud engineer with AWS Lambda EC2 S3 Terraform,cloud,cloud engineer with aws lambda ec s terraform,10.15
+24,Full stack engineer with Java React Spring Boot AWS,fullstack,full stack engineer with java react spring boot aws,46.41
+25,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,32.0
+26,ML engineer with NLP TensorFlow PyTorch models,data_science,ml engineer with nlp tensorflow pytorch models,3.71
+27,Frontend developer with Vue JavaScript HTML CSS,frontend,frontend developer with vue javascript html css,0.0
+28,DevOps engineer with Kubernetes Docker Jenkins AWS,devops,devops engineer with kubernetes docker jenkins aws,25.76
+29,Java developer with Spring Boot Hibernate REST APIs,backend,java developer with spring boot hibernate rest apis,30.34
+30,Data scientist with Python machine learning pipelines,data_science,data scientist with python machine learning pipelines,0.0
+31,Cloud engineer with AWS DevOps architecture scaling,cloud,cloud engineer with aws devops architecture scaling,10.9
+32,Full stack developer with React Node Express MongoDB,fullstack,full stack developer with react node express mongodb,0.0
+33,Python backend developer with Flask APIs microservices,backend,python backend developer with flask apis microservices,24.64
+34,ML engineer with sklearn regression classification models,data_science,ml engineer with sklearn regression classification models,3.42
+35,Frontend developer with React UI UX JavaScript,frontend,frontend developer with react ui ux javascript,0.0
+36,DevOps engineer with Docker Kubernetes CI CD automation,devops,devops engineer with docker kubernetes ci cd automation,15.7
+37,Backend engineer Java Spring Boot REST APIs SQL,backend,backend engineer java spring boot rest apis sql,42.44
+38,Data scientist with NLP deep learning Python pandas,data_science,data scientist with nlp deep learning python pandas,0.0
+39,Cloud engineer with AWS Kubernetes Terraform DevOps,cloud,cloud engineer with aws kubernetes terraform devops,13.09
+40,Full stack developer with React Java Spring AWS,fullstack,full stack developer with react java spring aws,31.99
+41,Python developer with Flask backend API development,backend,python developer with flask backend api development,7.83
+42,ML engineer with TensorFlow neural networks deep learning,data_science,ml engineer with tensorflow neural networks deep learning,3.27
+43,Frontend developer with HTML CSS JavaScript React,frontend,frontend developer with html css javascript react,0.0
+44,DevOps engineer with AWS Docker CI CD pipelines,devops,devops engineer with aws docker ci cd pipelines,24.68
+45,Backend developer Java microservices Spring Boot Kafka,backend,backend developer java microservices spring boot kafka,56.69
+46,Data scientist with Python AI machine learning models,data_science,data scientist with python ai machine learning models,0.0
+47,Cloud engineer with AWS infrastructure automation Linux,cloud,cloud engineer with aws infrastructure automation linux,10.58
+48,Full stack developer with MERN stack deployment AWS,fullstack,full stack developer with mern stack deployment aws,6.09
+49,Python backend engineer with Django REST APIs,backend,python backend engineer with django rest apis,12.57
+50,ML engineer with NLP transformers AI models Python,data_science,ml engineer with nlp transformers ai models python,3.73
+51,Frontend developer with Angular frontend development,frontend,frontend developer with angular frontend development,0.0
+52,DevOps engineer with Kubernetes Docker AWS Jenkins,devops,devops engineer with kubernetes docker aws jenkins,25.76
+53,Java backend developer with Spring Boot microservices,backend,java backend developer with spring boot microservices,65.66
+54,Data scientist with machine learning Python analytics,data_science,data scientist with machine learning python analytics,0.0
+55,Cloud engineer with AWS Terraform cloud computing,cloud,cloud engineer with aws terraform cloud computing,10.0
+56,Full stack developer with React Node backend APIs,fullstack,full stack developer with react node backend apis,8.19
+57,Python developer with Flask FastAPI backend systems,backend,python developer with flask fastapi backend systems,8.48
+58,ML engineer with sklearn data preprocessing pipelines,data_science,ml engineer with sklearn data preprocessing pipelines,3.81
+59,Frontend developer with Vue JavaScript frontend UI,frontend,frontend developer with vue javascript frontend ui,0.0
+60,DevOps engineer with CI CD Docker Kubernetes AWS,devops,devops engineer with ci cd docker kubernetes aws,24.8
+61,Backend Java engineer with Spring Boot APIs SQL,backend,backend java engineer with spring boot apis sql,47.06
+62,Data scientist with deep learning NLP AI Python,data_science,data scientist with deep learning nlp ai python,0.0
+63,Cloud engineer with AWS cloud architecture DevOps,cloud,cloud engineer with aws cloud architecture devops,10.71
+64,Full stack developer with React Node Express MongoDB,fullstack,full stack developer with react node express mongodb,0.0
+65,Python backend developer with API microservices Flask,backend,python backend developer with api microservices flask,22.13
+66,ML engineer with TensorFlow machine learning models,data_science,ml engineer with tensorflow machine learning models,4.19
+67,Frontend developer with React JavaScript frontend apps,frontend,frontend developer with react javascript frontend apps,0.0
+68,DevOps engineer with automation CI CD Kubernetes,devops,devops engineer with automation ci cd kubernetes,4.24
+69,Java backend developer with Spring Boot Kafka systems,backend,java backend developer with spring boot kafka systems,41.46
+70,Data scientist with Python ML data analysis,data_science,data scientist with python ml data analysis,0.0
+71,Cloud engineer with AWS scalable infrastructure DevOps,cloud,cloud engineer with aws scalable infrastructure devops,10.9
+72,Full stack developer with MERN stack React Node,fullstack,full stack developer with mern stack react node,0.0
+73,Python developer with backend APIs Django Flask,backend,python developer with backend apis django flask,8.47
+74,ML engineer with NLP deep learning AI pipelines,data_science,ml engineer with nlp deep learning ai pipelines,3.93
+75,Frontend developer with HTML CSS JS React,frontend,frontend developer with html css js react,0.0
+76,DevOps engineer with Docker Kubernetes cloud systems,devops,devops engineer with docker kubernetes cloud systems,17.92
+77,Backend engineer Java Spring Boot microservices APIs,backend,backend engineer java spring boot microservices apis,65.28
+78,Data scientist with ML statistical modeling Python,data_science,data scientist with ml statistical modeling python,0.0
+79,Cloud engineer with AWS DevOps cloud automation,cloud,cloud engineer with aws devops cloud automation,11.17
+80,Full stack developer with React Node AWS stack,fullstack,full stack developer with react node aws stack,6.71
+81,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,32.0
+82,ML engineer with sklearn AI ML pipelines Python,data_science,ml engineer with sklearn ai ml pipelines python,3.6
+83,Frontend developer with Angular UI development JavaScript,frontend,frontend developer with angular ui development javascript,0.0
+84,DevOps engineer with Docker Kubernetes CI CD pipelines,devops,devops engineer with docker kubernetes ci cd pipelines,16.24
+85,Java backend developer with Spring Boot REST APIs,backend,java backend developer with spring boot rest apis,43.07
+86,Data scientist with NLP AI machine learning models,data_science,data scientist with nlp ai machine learning models,0.0
+87,Cloud engineer with AWS Terraform DevOps tools,cloud,cloud engineer with aws terraform devops tools,11.49
+88,Full stack developer with MERN stack deployment,fullstack,full stack developer with mern stack deployment,0.0
+89,Python backend developer with Flask APIs systems,backend,python backend developer with flask apis systems,8.92
+90,ML engineer with TensorFlow deep learning models,data_science,ml engineer with tensorflow deep learning models,4.14
+91,Frontend developer with React frontend UI systems,frontend,frontend developer with react frontend ui systems,0.0
+92,DevOps engineer with CI CD automation AWS Docker,devops,devops engineer with ci cd automation aws docker,23.8
+93,Backend engineer Java Spring Boot microservices,backend,backend engineer java spring boot microservices,72.26
+94,Data scientist with Python ML pipelines analytics,data_science,data scientist with python ml pipelines analytics,0.0
+95,Cloud engineer with AWS cloud DevOps systems,cloud,cloud engineer with aws cloud devops systems,11.36
+96,Full stack developer with React Node Express,fullstack,full stack developer with react node express,0.0
+97,Python backend engineer with FastAPI microservices,backend,python backend engineer with fastapi microservices,32.0
+98,ML engineer with NLP machine learning pipelines,data_science,ml engineer with nlp machine learning pipelines,4.42
+99,Frontend developer with Angular UI development,frontend,frontend developer with angular ui development,0.0
+100,DevOps engineer with Kubernetes Docker AWS CI CD,devops,devops engineer with kubernetes docker aws ci cd,24.8
